@@ -1,0 +1,165 @@
+body {
+  margin: 0;
+  background-color: #f3f4f6;
+  color: #1f2937;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.container {
+  max-width: 480px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  color: #d97706; /* Cor voltada para construção/reformas (Laranja/Âmbar) */
+  font-size: 1.8rem;
+  margin: 0 0 0.4rem 0;
+}
+
+header p {
+  color: #4b5563;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.form-area {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+}
+
+.campo label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 0.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.campo input {
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: 2px solid #d1d5db;
+  border-radius: 8px;
+  outline: none;
+  background-color: #f9fafb;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.campo input:focus {
+  border-color: #d97706;
+  background-color: #ffffff;
+}
+
+.grid-dimensoes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.botoes {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+button {
+  flex: 1;
+  padding: 0.85rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-calcular {
+  background-color: #d97706;
+  color: #ffffff;
+}
+
+.btn-calcular:hover {
+  background-color: #b45309;
+}
+
+.btn-limpar {
+  background-color: #6b7280;
+  color: #ffffff;
+}
+
+.btn-limpar:hover {
+  background-color: #4b5563;
+}
+
+.mensagem-erro {
+  margin-top: 1.25rem;
+  padding: 0.85rem;
+  background-color: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fca5a5;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* Card de Resultado */
+.card-resultado {
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  background-color: #fffbebfb;
+  border: 2px solid #fcd34d;
+  border-radius: 10px;
+}
+
+.card-resultado h2 {
+  margin: 0 0 1rem 0;
+  font-size: 1.2rem;
+  color: #78350f;
+  text-align: center;
+}
+
+.detalhes-calculo {
+  font-size: 0.95rem;
+  color: #92400e;
+  margin-bottom: 1rem;
+}
+
+.detalhes-calculo p {
+  margin: 0 0 0.4rem 0;
+}
+
+.detalhes-calculo ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.resultado-final {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 0.8rem;
+  border-top: 1px dashed #f59e0b;
+  font-size: 1.1rem;
+  color: #78350f;
+}
+
+.resultado-final strong {
+  font-size: 1.4rem;
+  color: #b45309;
+}
